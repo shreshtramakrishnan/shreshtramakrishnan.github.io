@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name — Home</title>
+  <meta name="description" content="Personal website of Your Name.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html">YourName</a>
+      <button class="menu-btn" aria-label="Menu">&#9776;</button>
+      <ul class="nav-links">
+        <li><a class="active" href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <h1>Hi, I'm Your Name.</h1>
+      <p>I build things, write about them, and share what I learn. Welcome to my corner of the internet.</p>
+      <a class="btn" href="projects.html">See my work</a>
+      <a class="btn ghost" href="about.html">About me</a>
+    </section>
+
+    <section class="container fade-in">
+      <h2>Featured</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="images/project1.jpg" alt="Project one" onerror="this.src='https://picsum.photos/640/400?random=1'">
+          <div class="card-body">
+            <h3>Project One</h3>
+            <p>A short description of what this is and why it matters.</p>
+            <span class="tag">Design</span><span class="tag">Web</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/project2.jpg" alt="Project two" onerror="this.src='https://picsum.photos/640/400?random=2'">
+          <div class="card-body">
+            <h3>Project Two</h3>
+            <p>Another highlight. Link it to a page or an external site.</p>
+            <span class="tag">Code</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/project3.jpg" alt="Project three" onerror="this.src='https://picsum.photos/640/400?random=3'">
+          <div class="card-body">
+            <h3>Project Three</h3>
+            <p>Keep descriptions to one or two lines so cards stay tidy.</p>
+            <span class="tag">Writing</span>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container">&copy; 2026 Your Name · Built with GitHub Pages</div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

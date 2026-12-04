@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects — Your Name</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html">YourName</a>
+      <button class="menu-btn" aria-label="Menu">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a class="active" href="projects.html">Projects</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-title">
+      <h1>Projects</h1>
+      <p>Things I've made. Click a card to learn more.</p>
+    </div>
+
+    <section class="fade-in">
+      <div class="grid">
+        <a class="card" href="https://github.com/" style="color:inherit;text-decoration:none">
+          <img src="images/project1.jpg" alt="" onerror="this.src='https://picsum.photos/640/400?random=11'">
+          <div class="card-body"><h3>Project One</h3><p>Links to an external site or repo.</p><span class="tag">GitHub</span></div>
+        </a>
+        <a class="card" href="https://example.com" style="color:inherit;text-decoration:none">
+          <img src="images/project2.jpg" alt="" onerror="this.src='https://picsum.photos/640/400?random=12'">
+          <div class="card-body"><h3>Project Two</h3><p>Swap the link and image for your own.</p><span class="tag">Live demo</span></div>
+        </a>
+        <a class="card" href="gallery.html" style="color:inherit;text-decoration:none">
+          <img src="images/project3.jpg" alt="" onerror="this.src='https://picsum.photos/640/400?random=13'">
+          <div class="card-body"><h3>Project Three</h3><p>Links to another page on your site.</p><span class="tag">Photos</span></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="fade-in">
+      <h2>Demo video (your own file)</h2>
+      <!-- Put your file at videos/demo.mp4. Keep it under ~50 MB. -->
+      <div class="video-wrap">
+        <video controls preload="metadata" poster="images/project1.jpg">
+          <source src="videos/demo.mp4" type="video/mp4">
+          Your browser does not support video.
+        </video>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container">&copy; 2026 Your Name · Built with GitHub Pages</div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

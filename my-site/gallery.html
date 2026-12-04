@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery — Your Name</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html">YourName</a>
+      <button class="menu-btn" aria-label="Menu">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a class="active" href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-title">
+      <h1>Gallery</h1>
+      <p>Click any photo to view it full size.</p>
+    </div>
+
+    <section class="fade-in">
+      <!-- To add a photo: copy one <img> line, change the src. Files go in the images/ folder. -->
+      <div class="gallery">
+        <img src="https://picsum.photos/600/800?random=21" alt="Photo 1" loading="lazy">
+        <img src="https://picsum.photos/600/400?random=22" alt="Photo 2" loading="lazy">
+        <img src="https://picsum.photos/600/500?random=23" alt="Photo 3" loading="lazy">
+        <img src="https://picsum.photos/600/700?random=24" alt="Photo 4" loading="lazy">
+        <img src="https://picsum.photos/600/450?random=25" alt="Photo 5" loading="lazy">
+        <img src="https://picsum.photos/600/600?random=26" alt="Photo 6" loading="lazy">
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox"><img alt=""></div>
+  <footer><div class="container">&copy; 2026 Your Name · Built with GitHub Pages</div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

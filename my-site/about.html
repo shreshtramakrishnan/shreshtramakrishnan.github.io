@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — Your Name</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html">YourName</a>
+      <button class="menu-btn" aria-label="Menu">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a class="active" href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-title">
+      <h1>About me</h1>
+      <p>A little about who I am and what I do.</p>
+    </div>
+
+    <section class="about fade-in">
+      <img class="avatar" src="images/me.jpg" alt="Portrait of Your Name" onerror="this.src='https://picsum.photos/600/600?random=9'">
+      <div>
+        <p>Write your story here. Who are you, what do you care about, and what are you working on? Two or three short paragraphs works best.</p>
+        <p>You can add <a href="https://example.com">links</a>, <strong>bold text</strong> and <em>italics</em> anywhere.</p>
+        <h2 style="margin-top:2rem">Skills</h2>
+        <div class="skills">
+          <span class="tag">Python</span><span class="tag">HTML/CSS</span>
+          <span class="tag">Design</span><span class="tag">Writing</span>
+        </div>
+        <h2 style="margin-top:2rem">Journey</h2>
+        <div class="timeline">
+          <div class="item"><strong>2026 – Now</strong><br><small>Role or project</small><p>What you do or did here.</p></div>
+          <div class="item"><strong>2024 – 2026</strong><br><small>School or job</small><p>A short line about it.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="fade-in">
+      <h2>Intro video</h2>
+      <!-- YouTube: replace VIDEO_ID with the part after v= in the YouTube link -->
+      <div class="video-wrap">
+        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Intro video" allowfullscreen loading="lazy"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container">&copy; 2026 Your Name · Built with GitHub Pages</div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
