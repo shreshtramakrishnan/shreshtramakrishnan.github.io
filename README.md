@@ -1,4 +1,8 @@
-#personal_site
+# My Website
 
-// contents of this readme are arbitrary. 
-// endure, put up with whatever comes your way, learn to overcome weaknesses and pain, strive to push yourself to the breaking point but never cave in
+Static site hosted on GitHub Pages.
+
+- `index.html`, `about.html`, `projects.html`, `gallery.html`, `contact.html` are the pages
+- `style.css` holds the look (colors are at the top)
+- `script.js` handles the mobile menu, fade-in and photo lightbox
+- Put your pictures in `images/` and videos in `videos/`
