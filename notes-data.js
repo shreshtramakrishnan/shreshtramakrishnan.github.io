@@ -17,4 +17,12 @@ const NOTES = [
     tags: ["electronics"],
     summary: "No channel, no current: two back-to-back diodes between source and drain."
   }
+
+  {
+    title: "Quaternions",
+    date: "2026-12-29",
+    url: "notes/quaternions.html",
+    tags: ["math"],
+    summary: "another tool for 3d rotation computations"
+  },
 ];
