@@ -16,7 +16,7 @@ const NOTES = [
     url: "notes/mosfet-cutoff.html",
     tags: ["electronics"],
     summary: "No channel, no current: two back-to-back diodes between source and drain."
-  }
+  },
 
   {
     title: "Quaternions",
