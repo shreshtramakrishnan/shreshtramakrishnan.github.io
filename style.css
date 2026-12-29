@@ -71,6 +71,18 @@ figcaption { font-size: .88rem; color: var(--muted); text-align: center; margin-
 .empty { color: var(--muted); font-style: italic; }
 .rediscover { border: 1px dashed var(--line); border-radius: 10px; padding: 1rem 1.2rem; margin: 2rem 0; }
 .rediscover p { margin: 0 0 .7rem; }
+.wrap { text-align: center; }
+/* lists: keep bullets tidy when centered */
+ul, ol { list-style-position: inside; padding: 0; }
+
+/* code and the callout box: keep left-aligned so they stay readable */
+pre, .callout { text-align: left; }
+
+/* blockquote: center it instead of a side bar */
+blockquote { border-left: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: .8rem 1rem; }
+
+/* menu and tag buttons: center them */
+nav, .tools, .tags { justify-content: center; text-align: center; }
 
 footer { margin-top: 3.5rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; font-family: ui-monospace, Menlo, monospace; }
 .back { font-family: ui-monospace, Menlo, monospace; font-size: .9rem; }
