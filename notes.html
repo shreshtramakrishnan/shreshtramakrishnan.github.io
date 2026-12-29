@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Notes — yourname</title>
+  <meta name="description" content="Notes on the things I learn, written for my future self.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <a class="wordmark" href="index.html">yourname</a>
+  <nav>
+    <a href="index.html">home</a>
+    <a class="active" href="notes.html">notes</a>
+    <a href="bookshelf.html">bookshelf</a>
+    <a href="watchlist.html">watchlist</a>
+    <a href="questions.html">questions</a>
+    <a href="music.html">music</a>
+    <a href="about.html">about</a>
+  </nav>
+
+  <h1>Notes</h1>
+  <p class="meta">documentation for my future self</p>
+  <blockquote>Write it while it's exciting. Read it when you've forgotten. Feel it again.</blockquote>
+
+  <div class="tools">
+    <input id="search" type="search" placeholder="Search notes…" aria-label="Search notes">
+    <button class="btn" data-random>Random note</button>
+  </div>
+  <div class="tags" id="tags"></div>
+
+  <ul class="note-list" id="note-list"></ul>
+
+  <footer>Thanks for visiting! (◕‿◕)</footer>
+</div>
+<script src="notes-data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -3,66 +3,55 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="google-site-verification" content="EwDJaq6COOOdDqbwCK0fvoKn3pUeFipZVWynu7hCv-U" />
-  <title>Your Name — Home</title>
-  <meta name="description" content="Personal website of Your Name.">
+  <title>yourname — notes to my future self</title>
+  <meta name="description" content="A personal notebook: things I learned, written down so I can feel the spark again later.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav">
-      <a class="logo" href="index.html">YourName</a>
-      <button class="menu-btn" aria-label="Menu">&#9776;</button>
-      <ul class="nav-links">
-        <li><a class="active" href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="gallery.html">Gallery</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </div>
-  </header>
+<div class="wrap">
+  <a class="wordmark" href="index.html">yourname</a>
+  <nav>
+    <a class="active" href="index.html">home</a>
+    <a href="notes.html">notes</a>
+    <a href="bookshelf.html">bookshelf</a>
+    <a href="watchlist.html">watchlist</a>
+    <a href="questions.html">questions</a>
+    <a href="music.html">music</a>
+    <a href="about.html">about</a>
+  </nav>
 
-  <main>
-    <section class="hero container">
-      <h1>Hi, I'm Your Name.</h1>
-      <p>I build things, write about them, and share what I learn. Welcome to my corner of the internet.</p>
-      <a class="btn" href="projects.html">See my work</a>
-      <a class="btn ghost" href="about.html">About me</a>
-    </section>
+  <p>Hi, I'm <strong>Your Name</strong>. I [what you do, in one line], and I'm always learning something new.</p>
 
-    <section class="container fade-in">
-      <h2>Featured</h2>
-      <div class="grid">
-        <article class="card">
-          <img src="images/project1.jpg" alt="Project one" onerror="this.src='https://picsum.photos/640/400?random=1'">
-          <div class="card-body">
-            <h3>Project One</h3>
-            <p>A short description of what this is and why it matters.</p>
-            <span class="tag">Design</span><span class="tag">Web</span>
-          </div>
-        </article>
-        <article class="card">
-          <img src="images/project2.jpg" alt="Project two" onerror="this.src='https://picsum.photos/640/400?random=2'">
-          <div class="card-body">
-            <h3>Project Two</h3>
-            <p>Another highlight. Link it to a page or an external site.</p>
-            <span class="tag">Code</span>
-          </div>
-        </article>
-        <article class="card">
-          <img src="images/project3.jpg" alt="Project three" onerror="this.src='https://picsum.photos/640/400?random=3'">
-          <div class="card-body">
-            <h3>Project Three</h3>
-            <p>Keep descriptions to one or two lines so cards stay tidy.</p>
-            <span class="tag">Writing</span>
-          </div>
-        </article>
-      </div>
-    </section>
-  </main>
+  <h2>theme</h2>
+  <p>I learn a lot and I forget a lot. What I never forget is the feeling of the first time something clicks. This website is my notebook for exactly that: I write things down while they're fresh and exciting, so that one quiet afternoon, years from now, I can read them and feel that fascination all over again.</p>
+  <p>It is documentation for my future self. If it helps you too, even better.</p>
 
-  <footer><div class="container">&copy; 2026 Your Name · Built with GitHub Pages</div></footer>
-  <script src="script.js"></script>
+  <div class="rediscover">
+    <p><strong>Feeling curious?</strong> Let a random note pick itself.</p>
+    <button class="btn" data-random>Rediscover something →</button>
+  </div>
+
+  <h2>latest notes</h2>
+  <ul class="note-list" id="recent"></ul>
+  <p><a href="notes.html">All notes →</a></p>
+
+  <h2>few facts about me</h2>
+  <ul>
+    <li>I live in [city].</li>
+    <li>I studied [subject] at [place].</li>
+    <li>I'm currently working on [project].</li>
+    <li>Outside work I enjoy [hobby].</li>
+  </ul>
+
+  <h2>reach out</h2>
+  <ul>
+    <li><a href="mailto:you@example.com">you@example.com</a></li>
+    <li><a href="https://github.com/YOUR-USERNAME">GitHub</a></li>
+  </ul>
+
+  <footer>Thanks for visiting! (◕‿◕) · hosted on GitHub Pages</footer>
+</div>
+<script src="notes-data.js"></script>
+<script src="script.js"></script>
 </body>
 </html>

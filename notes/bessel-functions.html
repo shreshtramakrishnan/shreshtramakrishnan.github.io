@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bessel functions: what they are and why they show up — yourname</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]})"></script>
+</head>
+<body>
+<div class="wrap">
+  <a class="wordmark" href="../index.html">yourname</a>
+  <nav>
+    <a href="../index.html">home</a>
+    <a class="active" href="../notes.html">notes</a>
+    <a href="../bookshelf.html">bookshelf</a>
+    <a href="../watchlist.html">watchlist</a>
+    <a href="../questions.html">questions</a>
+    <a href="../music.html">music</a>
+    <a href="../about.html">about</a>
+  </nav>
+
+  <p class="back"><a href="../notes.html">← all notes</a></p>
+  <h1>Bessel functions: what they are and why they show up</h1>
+  <p class="meta">29 Dec 2026 · #math #physics</p>
+
+  <div class="callout"><strong>The one-line version:</strong> Bessel functions are the "sine waves of a circle". They solve wave and heat problems whenever the shape is round.</div>
+
+  <h2>The equation</h2>
+  <p>Bessel's equation of order $n$ is</p>
+  $$ x^2 y'' + x y' + (x^2 - n^2)\,y = 0 $$
+  <p>Its well-behaved solution at the origin is the Bessel function of the first kind, $J_n(x)$. It looks like a sine wave whose amplitude slowly decays, and it crosses zero again and again.</p>
+
+  <h2>Why it appears</h2>
+  <p>Take the wave equation or the heat equation and write it in <em>cylindrical coordinates</em> $(r,\theta,z)$. Separating variables gives a sine or cosine for the angle and, for the radial part, exactly Bessel's equation. In Cartesian coordinates the same step gives sines. So round problems get Bessel functions.</p>
+
+  <h2>Where you meet them</h2>
+  <ul>
+    <li><strong>Vibrating drumhead:</strong> the modes of a circular membrane are $J_n(kr)\cos(n\theta)$, and the zeros of $J_n$ set the allowed frequencies.</li>
+    <li><strong>Waveguides and optical fibres:</strong> modes in a circular guide.</li>
+    <li><strong>Heat flow</strong> in a cylinder or disc.</li>
+    <li><strong>FM signals:</strong> the spectrum of a frequency-modulated carrier has sideband amplitudes given by $J_n(\beta)$.</li>
+  </ul>
+
+  <h2>Try it yourself</h2>
+<pre><code>import numpy as np
+from scipy.special import jv
+import matplotlib.pyplot as plt
+
+x = np.linspace(0, 20, 400)
+for n in range(4):
+    plt.plot(x, jv(n, x), label=f"J{n}")
+plt.legend(); plt.show()</code></pre>
+
+  <hr>
+  <p class="meta">Things to revisit: Bessel functions of the second kind $Y_n$, orthogonality, Fourier–Bessel series.</p>
+  <footer>Thanks for visiting! (◕‿◕)</footer>
+</div>
+</body>
+</html>

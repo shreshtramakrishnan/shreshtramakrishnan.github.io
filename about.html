@@ -3,58 +3,46 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>About — Your Name</title>
+  <title>About — yourname</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav">
-      <a class="logo" href="index.html">YourName</a>
-      <button class="menu-btn" aria-label="Menu">&#9776;</button>
-      <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a class="active" href="about.html">About</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="gallery.html">Gallery</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </div>
-  </header>
+<div class="wrap">
+  <a class="wordmark" href="index.html">yourname</a>
+  <nav>
+    <a href="index.html">home</a>
+    <a href="notes.html">notes</a>
+    <a href="bookshelf.html">bookshelf</a>
+    <a href="watchlist.html">watchlist</a>
+    <a href="questions.html">questions</a>
+    <a href="music.html">music</a>
+    <a class="active" href="about.html">about</a>
+  </nav>
 
-  <main class="container">
-    <div class="page-title">
-      <h1>About me</h1>
-      <p>A little about who I am and what I do.</p>
-    </div>
+  <h1>About me</h1>
+  <p class="meta">the person behind the notes</p>
 
-    <section class="about fade-in">
-      <img class="avatar" src="images/me.jpg" alt="Portrait of Your Name" onerror="this.src='https://picsum.photos/600/600?random=9'">
-      <div>
-        <p>Write your story here. Who are you, what do you care about, and what are you working on? Two or three short paragraphs works best.</p>
-        <p>You can add <a href="https://example.com">links</a>, <strong>bold text</strong> and <em>italics</em> anywhere.</p>
-        <h2 style="margin-top:2rem">Skills</h2>
-        <div class="skills">
-          <span class="tag">Python</span><span class="tag">HTML/CSS</span>
-          <span class="tag">Design</span><span class="tag">Writing</span>
-        </div>
-        <h2 style="margin-top:2rem">Journey</h2>
-        <div class="timeline">
-          <div class="item"><strong>2026 – Now</strong><br><small>Role or project</small><p>What you do or did here.</p></div>
-          <div class="item"><strong>2024 – 2026</strong><br><small>School or job</small><p>A short line about it.</p></div>
-        </div>
-      </div>
-    </section>
+  <figure>
+    <img src="images/me.jpg" alt="Portrait of Your Name" width="220" onerror="this.src='https://picsum.photos/220/220?random=8'">
+  </figure>
 
-    <section class="fade-in">
-      <h2>Intro video</h2>
-      <!-- YouTube: replace VIDEO_ID with the part after v= in the YouTube link -->
-      <div class="video-wrap">
-        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Intro video" allowfullscreen loading="lazy"></iframe>
-      </div>
-    </section>
-  </main>
+  <p>Write your story here in a few short paragraphs: who you are, what you studied, what you work on, and what makes you curious.</p>
+  <p>Mention why you keep this notebook. Future you is the main reader, so be honest and specific.</p>
 
-  <footer><div class="container">&copy; 2026 Your Name · Built with GitHub Pages</div></footer>
-  <script src="script.js"></script>
+  <h2>timeline</h2>
+  <ul>
+    <li><strong>2026 – now:</strong> what you're doing at the moment.</li>
+    <li><strong>2022 – 2026:</strong> school or previous work.</li>
+  </ul>
+
+  <h2>reach out</h2>
+  <ul>
+    <li>Email: <a href="mailto:you@example.com">you@example.com</a></li>
+    <li><a href="https://github.com/YOUR-USERNAME">GitHub</a></li>
+    <li><a href="https://www.linkedin.com/in/your-profile">LinkedIn</a></li>
+  </ul>
+
+  <footer>Thanks for visiting! (◕‿◕)</footer>
+</div>
 </body>
 </html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why a MOSFET acts like an open switch in cut-off — yourname</title>
+  <link rel="stylesheet" href="../style.css">
+  <!-- Math support (KaTeX). Write math between $...$ (inline) or $$...$$ (display). -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]})"></script>
+</head>
+<body>
+<div class="wrap">
+  <a class="wordmark" href="../index.html">yourname</a>
+  <nav>
+    <a href="../index.html">home</a>
+    <a class="active" href="../notes.html">notes</a>
+    <a href="../bookshelf.html">bookshelf</a>
+    <a href="../watchlist.html">watchlist</a>
+    <a href="../questions.html">questions</a>
+    <a href="../music.html">music</a>
+    <a href="../about.html">about</a>
+  </nav>
+
+  <p class="back"><a href="../notes.html">← all notes</a></p>
+  <h1>Why a MOSFET acts like an open switch in cut-off</h1>
+  <p class="meta">28 Dec 2026 · #electronics</p>
+
+  <div class="callout"><strong>The one-line version:</strong> below the threshold voltage there is no conducting channel, so the drain and source are separated by two back-to-back diodes, and no current can flow.</div>
+
+  <h2>The picture</h2>
+  <p>Take an n-channel MOSFET. The source and drain are n-type regions sitting in a p-type body. Between them is p-type silicon, so going from source to drain you cross an n–p junction and then a p–n junction. Those two diodes point in opposite directions, so whichever way you apply a voltage, one of them is reverse biased.</p>
+
+  <figure>
+    <svg viewBox="0 0 520 220" role="img" aria-label="NMOS cross-section with no channel in cut-off" style="width:100%;height:auto;max-width:520px;display:block;margin:auto">
+      <rect x="20" y="120" width="480" height="80" fill="#c9b99a" opacity=".5"/>
+      <text x="250" y="190" text-anchor="middle" font-size="13" fill="currentColor">p-type body</text>
+      <rect x="60" y="120" width="100" height="40" fill="#6aa0e0" opacity=".7"/>
+      <text x="110" y="145" text-anchor="middle" font-size="13" fill="currentColor">n+ source</text>
+      <rect x="360" y="120" width="100" height="40" fill="#6aa0e0" opacity=".7"/>
+      <text x="410" y="145" text-anchor="middle" font-size="13" fill="currentColor">n+ drain</text>
+      <rect x="160" y="108" width="200" height="12" fill="#999" opacity=".6"/>
+      <text x="260" y="104" text-anchor="end" font-size="11" fill="currentColor" dx="40">oxide</text>
+      <rect x="170" y="70" width="180" height="32" fill="#8a8a8a"/>
+      <text x="260" y="91" text-anchor="middle" font-size="13" fill="#fff">gate (V_GS &lt; V_th)</text>
+      <text x="260" y="150" text-anchor="middle" font-size="12" fill="currentColor">no channel here</text>
+    </svg>
+    <figcaption>Cut-off: with $V_{GS} &lt; V_{th}$ nothing connects source to drain. (Simplified sketch.)</figcaption>
+  </figure>
+
+  <h2>What the gate does</h2>
+  <p>A positive gate voltage pushes holes away from the silicon surface under the gate and pulls electrons toward it. Once $V_{GS}$ exceeds the threshold voltage $V_{th}$, enough electrons gather there to form an n-type <em>inversion channel</em> that joins source to drain. Below $V_{th}$, that channel does not exist.</p>
+
+  <h2>The three regions</h2>
+  $$ I_D \approx 0 \qquad (V_{GS} &lt; V_{th}) \quad \text{(cut-off)} $$
+  $$ I_D = \mu_n C_{ox}\frac{W}{L}\left[(V_{GS}-V_{th})V_{DS} - \frac{V_{DS}^2}{2}\right] \quad \text{(triode)} $$
+  $$ I_D = \frac{1}{2}\mu_n C_{ox}\frac{W}{L}(V_{GS}-V_{th})^2 \quad \text{(saturation)} $$
+
+  <h2>Not perfectly open</h2>
+  <p>"Open switch" is the ideal model. In real devices a tiny <strong>subthreshold leakage current</strong> still flows, growing exponentially with $V_{GS}$ as you approach $V_{th}$. It is small per transistor, but across billions of transistors it is a real part of a chip's power budget.</p>
+
+  <hr>
+  <p class="meta">Things to revisit: body effect, short-channel effects, how $V_{th}$ is set by doping.</p>
+  <footer>Thanks for visiting! (◕‿◕)</footer>
+</div>
+</body>
+</html>
